@@ -558,5 +558,15 @@
     "start_date": "2026-11-26T16:00:00.000Z",
     "end_date": "2026-12-03T16:00:00.000Z",
     "scraped_at": "2026-11-27T10:23:17.010925+00:00"
+  },
+  {
+    "title": "Strange Antiquities",
+    "platform": "Epic Games",
+    "original_price": "IDR 124,999",
+    "thumbnail": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+    "url": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+    "start_date": "2026-12-03T16:00:00.000Z",
+    "end_date": "2026-12-10T16:00:00.000Z",
+    "scraped_at": "2026-12-04T02:45:00.842011+00:00"
   }
 ]

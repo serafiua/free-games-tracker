@@ -2,7 +2,7 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-08 12:40 UTC_
+_Last updated: 2026-12-09 14:01 UTC_
 
 ## 🔥 Current free games
 

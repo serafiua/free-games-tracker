@@ -568,5 +568,15 @@
     "start_date": "2026-12-03T16:00:00.000Z",
     "end_date": "2026-12-10T16:00:00.000Z",
     "scraped_at": "2026-12-04T02:45:00.842011+00:00"
+  },
+  {
+    "title": "Skull and Bones Deluxe Edition",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+    "url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+    "start_date": "2026-12-10T16:00:00.000Z",
+    "end_date": "2026-12-17T16:00:00.000Z",
+    "scraped_at": "2026-12-10T16:13:10.194605+00:00"
   }
 ]

@@ -578,5 +578,15 @@
     "start_date": "2026-12-10T16:00:00.000Z",
     "end_date": "2026-12-17T16:00:00.000Z",
     "scraped_at": "2026-12-10T16:13:10.194605+00:00"
+  },
+  {
+    "title": "My Time at Sandrock",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+    "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
+    "start_date": "2026-12-17T16:00:00.000Z",
+    "end_date": "2026-12-18T16:00:00.000Z",
+    "scraped_at": "2026-12-18T07:36:40.628968+00:00"
   }
 ]

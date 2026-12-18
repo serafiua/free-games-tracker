@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-17 07:57 UTC_
+_Last updated: 2026-12-18 07:36 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Skull and Bones Deluxe Edition](https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition) | 0 | Dec 17, 2026 |
+| [My Time at Sandrock](https://store.epicgames.com/en-US/p/my-time-at-sandrock) | 0 | Dec 18, 2026 |
 
 ## 📦 Data
 

@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-18 07:36 UTC_
+_Last updated: 2026-12-19 07:17 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [My Time at Sandrock](https://store.epicgames.com/en-US/p/my-time-at-sandrock) | 0 | Dec 18, 2026 |
+| [PlateUp!](https://store.epicgames.com/en-US/p/plateup-a99631) | 0 | Dec 19, 2026 |
 
 ## 📦 Data
 

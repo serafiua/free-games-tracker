@@ -588,5 +588,15 @@
     "start_date": "2026-12-17T16:00:00.000Z",
     "end_date": "2026-12-18T16:00:00.000Z",
     "scraped_at": "2026-12-18T07:36:40.628968+00:00"
+  },
+  {
+    "title": "PlateUp!",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+    "url": "https://store.epicgames.com/en-US/p/plateup-a99631",
+    "start_date": "2026-12-18T16:00:00.000Z",
+    "end_date": "2026-12-19T16:00:00.000Z",
+    "scraped_at": "2026-12-19T07:17:40.802750+00:00"
   }
 ]

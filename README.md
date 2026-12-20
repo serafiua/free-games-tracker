@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-19 07:17 UTC_
+_Last updated: 2026-12-20 07:27 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [PlateUp!](https://store.epicgames.com/en-US/p/plateup-a99631) | 0 | Dec 19, 2026 |
+| [1000xRESIST](https://store.epicgames.com/en-US/p/1000xresist-fd0537) | 0 | Dec 20, 2026 |
 
 ## 📦 Data
 

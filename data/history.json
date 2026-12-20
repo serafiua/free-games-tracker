@@ -598,5 +598,15 @@
     "start_date": "2026-12-18T16:00:00.000Z",
     "end_date": "2026-12-19T16:00:00.000Z",
     "scraped_at": "2026-12-19T07:17:40.802750+00:00"
+  },
+  {
+    "title": "1000xRESIST",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+    "url": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
+    "start_date": "2026-12-19T16:00:00.000Z",
+    "end_date": "2026-12-20T16:00:00.000Z",
+    "scraped_at": "2026-12-20T07:27:42.346833+00:00"
   }
 ]

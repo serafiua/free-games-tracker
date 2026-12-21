@@ -608,5 +608,15 @@
     "start_date": "2026-12-19T16:00:00.000Z",
     "end_date": "2026-12-20T16:00:00.000Z",
     "scraped_at": "2026-12-20T07:27:42.346833+00:00"
+  },
+  {
+    "title": "Graveyard Keeper",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+    "url": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
+    "start_date": "2026-12-20T16:00:00.000Z",
+    "end_date": "2026-12-21T16:00:00.000Z",
+    "scraped_at": "2026-12-21T08:14:26.447347+00:00"
   }
 ]

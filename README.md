@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-20 07:27 UTC_
+_Last updated: 2026-12-21 08:14 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [1000xRESIST](https://store.epicgames.com/en-US/p/1000xresist-fd0537) | 0 | Dec 20, 2026 |
+| [Graveyard Keeper](https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116) | 0 | Dec 21, 2026 |
 
 ## 📦 Data
 

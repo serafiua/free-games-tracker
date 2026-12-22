@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-21 08:14 UTC_
+_Last updated: 2026-12-22 08:18 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Graveyard Keeper](https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116) | 0 | Dec 21, 2026 |
+| [Demonic Mahjong](https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d) | 0 | Dec 22, 2026 |
 
 ## 📦 Data
 

@@ -628,5 +628,15 @@
     "start_date": "2026-12-21T16:00:00.000Z",
     "end_date": "2026-12-22T16:00:00.000Z",
     "scraped_at": "2026-12-22T08:18:47.811925+00:00"
+  },
+  {
+    "title": "Dungeon Clawler",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+    "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
+    "start_date": "2026-12-22T16:00:00.000Z",
+    "end_date": "2026-12-23T16:00:00.000Z",
+    "scraped_at": "2026-12-23T08:09:19.014134+00:00"
   }
 ]

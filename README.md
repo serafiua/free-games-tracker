@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-22 08:18 UTC_
+_Last updated: 2026-12-23 08:09 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Demonic Mahjong](https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d) | 0 | Dec 22, 2026 |
+| [Dungeon Clawler](https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f) | 0 | Dec 23, 2026 |
 
 ## 📦 Data
 

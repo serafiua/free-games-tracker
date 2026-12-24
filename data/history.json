@@ -638,5 +638,15 @@
     "start_date": "2026-12-22T16:00:00.000Z",
     "end_date": "2026-12-23T16:00:00.000Z",
     "scraped_at": "2026-12-23T08:09:19.014134+00:00"
+  },
+  {
+    "title": "Fortune Seller",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+    "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
+    "start_date": "2026-12-23T16:00:00.000Z",
+    "end_date": "2026-12-24T16:00:00.000Z",
+    "scraped_at": "2026-12-24T08:06:45.424794+00:00"
   }
 ]

@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-23 08:09 UTC_
+_Last updated: 2026-12-24 08:06 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Dungeon Clawler](https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f) | 0 | Dec 23, 2026 |
+| [Fortune Seller](https://store.epicgames.com/en-US/p/fortune-seller-218103) | 0 | Dec 24, 2026 |
 
 ## 📦 Data
 

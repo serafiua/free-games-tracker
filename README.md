@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-24 08:06 UTC_
+_Last updated: 2026-12-25 08:25 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Fortune Seller](https://store.epicgames.com/en-US/p/fortune-seller-218103) | 0 | Dec 24, 2026 |
+| [Sea of Stars: Sunset Edition](https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97) | 0 | Dec 25, 2026 |
 
 ## 📦 Data
 

@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-25 08:25 UTC_
+_Last updated: 2026-12-26 08:00 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Sea of Stars: Sunset Edition](https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97) | 0 | Dec 25, 2026 |
+| [DEATHLOOP](https://store.epicgames.com/en-US/p/deathloop) | 0 | Dec 26, 2026 |
 
 ## 📦 Data
 

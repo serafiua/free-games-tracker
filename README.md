@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-26 08:00 UTC_
+_Last updated: 2026-12-27 08:01 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [DEATHLOOP](https://store.epicgames.com/en-US/p/deathloop) | 0 | Dec 26, 2026 |
+| [UNBEATABLE](https://store.epicgames.com/en-US/p/unbeatable-e0ea49) | 0 | Dec 27, 2026 |
 
 ## 📦 Data
 

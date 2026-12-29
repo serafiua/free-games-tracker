@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-28 09:09 UTC_
+_Last updated: 2026-12-29 08:58 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Monument Valley 3](https://store.epicgames.com/en-US/p/monument-valley-3-e8f642) | 0 | Dec 28, 2026 |
+| [Alien: Isolation](https://store.epicgames.com/en-US/p/alien-isolation) | 0 | Dec 29, 2026 |
 
 ## 📦 Data
 

@@ -2,13 +2,11 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-29 08:58 UTC_
+_Last updated: 2026-12-30 08:52 UTC_
 
 ## 🔥 Current free games
 
-| Game | Normal Price | Available Until |
-|------|-------------|-----------------|
-| [Alien: Isolation](https://store.epicgames.com/en-US/p/alien-isolation) | 0 | Dec 29, 2026 |
+_No free games found right now. Check back later!_
 
 ## 📦 Data
 

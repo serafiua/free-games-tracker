@@ -2,13 +2,13 @@
 
 Automatically tracks free games from **Epic Games** — updated daily via GitHub Actions.
 
-_Last updated: 2026-12-31 08:51 UTC_
+_Last updated: 2027-01-01 09:07 UTC_
 
 ## 🔥 Current free games
 
 | Game | Normal Price | Available Until |
 |------|-------------|-----------------|
-| [Another Crab's Treasure](https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46) | 0 | Dec 31, 2026 |
+| [PAYDAY 3](https://store.epicgames.com/en-US/p/payday-3) | 0 | Jan 07, 2027 |
 
 ## 📦 Data
 

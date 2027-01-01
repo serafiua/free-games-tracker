@@ -708,5 +708,15 @@
     "start_date": "2026-12-30T16:00:00.000Z",
     "end_date": "2026-12-31T16:00:00.000Z",
     "scraped_at": "2026-12-31T08:51:35.736370+00:00"
+  },
+  {
+    "title": "PAYDAY 3",
+    "platform": "Epic Games",
+    "original_price": "0",
+    "thumbnail": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+    "url": "https://store.epicgames.com/en-US/p/payday-3",
+    "start_date": "2026-12-31T16:00:00.000Z",
+    "end_date": "2027-01-07T16:00:00.000Z",
+    "scraped_at": "2027-01-01T09:07:13.713787+00:00"
   }
 ]
